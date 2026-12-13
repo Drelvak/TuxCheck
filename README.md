@@ -1,6 +1,4 @@
-# TuxCheck
-
-A simple Path of Exile 2 price checker for Linux on KDE Plasma Wayland.
+<p align="center"><img src="assets/banner.png" alt="TuxCheck: Path of Exile 2 price checker for KDE Plasma Wayland" width="800"></p>
 
 ## Requirements
 
@@ -15,6 +13,10 @@ A simple Path of Exile 2 price checker for Linux on KDE Plasma Wayland.
 4. In game, hover an item and press **Ctrl+D**.
 
 **About KDE's "Remote control" prompt:** that's just KDE's standard wording for apps with hotkeys. TuxCheck only uses it to press Ctrl+C to copy the hovered item. It can't see your screen or use your mouse.
+
+## Screenshots
+
+_Coming soon._
 
 ## Why does this exist?
 
