@@ -24,6 +24,8 @@ No Windows support. No X11 support. No unnecessary features. Just a price checke
 - Path of Exile 2 in **borderless windowed** or **fullscreen** mode, with the English game client.
 - x86_64 Linux. Nothing else to install: everything is inside the AppImage.
 
+For reference, I use Arch Linux with KDE Plasma on Wayland, and it just works.
+
 ## How to run
 
 1. Download `TuxCheck-x86_64.AppImage` from the [latest release](https://github.com/Drelvak/TuxCheck-releases/releases/latest).
@@ -31,8 +33,12 @@ No Windows support. No X11 support. No unnecessary features. Just a price checke
 3. Double-click it, or run it from a terminal to see logs.
 4. First launch only, KDE shows two prompts. Accept both:
    - **Global shortcuts**: confirm Ctrl+D (price check) and F5 (go to hideout). You can pick other keys there.
-   - **Remote control / input**: allow **keyboard**. This is only used to send one Ctrl+C to the game when you press the hotkey.
+   - **Remote control / input**: allow **keyboard** (see the note below).
 5. In game, hover an item and press **Ctrl+D**. Nothing appears on screen until you do.
+
+### About the "Remote control" prompt
+
+Don't let the name worry you. "Remote control" is just KDE's standard wording whenever an app wants to press keys for you, which is what any hotkey tool like this needs. TuxCheck only asks for the keyboard. It uses it to press Ctrl+C once to copy the item you're hovering (and, if you use F5, to type `/hideout` in chat). It can't see your screen and it can't move or click your mouse. KDE remembers your choice, so you only see the prompt once.
 
 The tray icon (penguin) has **Select League**, **Change Hotkeys** and **Quit** on its right-click menu.
 
