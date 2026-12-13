@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/logo.png" alt="TuxCheck logo" width="96"></p>
 <h1 align="center">TuxCheck</h1>
-<p align="center">A simple Path of Exile 2 price checker for Linux on Wayland.</p>
+<p align="center">A lightweight, simple, modern Linux-focused Path of Exile 2 price checker for Wayland.</p>
 
 ## Why does this exist?
 
