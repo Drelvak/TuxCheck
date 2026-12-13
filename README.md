@@ -7,7 +7,7 @@
 
 ## How to use
 
-1. Download the AppImage from the [latest release](https://github.com/Drelvak/TuxCheck-releases/releases/latest).
+1. Download the AppImage from the [latest release](https://github.com/Drelvak/TuxCheck/releases/latest).
 2. Double-click it.
 3. Allow KDE's two prompts on first launch.
 4. In game, hover an item and press **Ctrl+D**.
