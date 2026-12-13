@@ -22,7 +22,7 @@ No Windows support. No X11 support. Just a modern, lightweight, simplistic Wayla
 
 <p align="center"><img src="assets/demo.webp" alt="Hover an item, press Ctrl+D, see prices" width="800"></p>
 
-<p align="center"><img src="assets/gifts-from-above.png" alt="Gifts from Above price check" width="800"></p>
+<p align="center"><img src="assets/mageblood-estimate.png" alt="Mageblood price check with estimated price" width="800"></p>
 
 ## Requirements
 
