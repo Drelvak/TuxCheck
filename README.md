@@ -27,7 +27,7 @@ Other Wayland desktops are untested. A few parts use KDE features (closing the p
 
 ## How to use
 
-1. Download the AppImage from the [latest release](https://github.com/Drelvak/TuxCheck/releases/latest).
+1. [Download TuxCheck-x86_64.AppImage](https://github.com/Drelvak/TuxCheck/raw/download/TuxCheck-x86_64.AppImage) (always the latest version).
 2. Double-click it.
 3. Allow KDE's two prompts on first launch.
 4. In game, hover an item and press **Ctrl+D**.
