@@ -16,7 +16,12 @@
 
 ## Screenshots
 
-_Coming soon._
+<p align="center"><img src="assets/demo.gif" alt="Hover an item, press Ctrl+D, see prices" width="800"></p>
+
+<p align="center">
+  <img src="assets/mageblood.png" alt="Mageblood price check" width="49%">
+  <img src="assets/gifts-from-above.png" alt="Gifts from Above price check" width="49%">
+</p>
 
 ## Why does this exist?
 
