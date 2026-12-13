@@ -18,6 +18,12 @@ The goal is to provide the core price-checking functionality you're already accu
 
 No Windows support. No X11 support. Just a modern, lightweight, simplistic Wayland price checker.
 
+## Screenshots
+
+<p align="center"><img src="assets/demo.webp" alt="Hover an item, press Ctrl+D, see prices" width="800"></p>
+
+<p align="center"><img src="assets/gifts-from-above.png" alt="Gifts from Above price check" width="800"></p>
+
 ## Requirements
 
 - A Wayland desktop. Tested on Arch Linux with KDE Plasma, where it just works.
@@ -33,12 +39,6 @@ Other Wayland desktops are untested. A few parts use KDE features (closing the p
 4. In game, hover an item and press **Ctrl+D**.
 
 **About KDE's "Remote control" prompt:** that's just KDE's standard wording for apps with hotkeys. TuxCheck only uses it to press Ctrl+C to copy the hovered item. It can't see your screen or use your mouse.
-
-## Screenshots
-
-<p align="center"><img src="assets/demo.webp" alt="Hover an item, press Ctrl+D, see prices" width="800"></p>
-
-<p align="center"><img src="assets/gifts-from-above.png" alt="Gifts from Above price check" width="800"></p>
 
 ## License
 
