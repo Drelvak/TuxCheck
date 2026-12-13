@@ -1,27 +1,6 @@
-<p align="center"><img src="assets/banner.png" alt="TuxCheck: Path of Exile 2 price checker for KDE Plasma Wayland" width="800"></p>
-
-## Requirements
-
-- KDE Plasma on Wayland (tested on Arch Linux, it just works)
-- PoE 2 in borderless or fullscreen mode
-
-## How to use
-
-1. Download the AppImage from the [latest release](https://github.com/Drelvak/TuxCheck/releases/latest).
-2. Double-click it.
-3. Allow KDE's two prompts on first launch.
-4. In game, hover an item and press **Ctrl+D**.
-
-**About KDE's "Remote control" prompt:** that's just KDE's standard wording for apps with hotkeys. TuxCheck only uses it to press Ctrl+C to copy the hovered item. It can't see your screen or use your mouse.
-
-## Screenshots
-
-<p align="center"><img src="assets/demo.gif" alt="Hover an item, press Ctrl+D, see prices" width="800"></p>
-
-<p align="center">
-  <img src="assets/mageblood.png" alt="Mageblood price check" width="49%">
-  <img src="assets/gifts-from-above.png" alt="Gifts from Above price check" width="49%">
-</p>
+<p align="center"><img src="assets/logo.png" alt="TuxCheck logo" width="96"></p>
+<h1 align="center">TuxCheck</h1>
+<p align="center">A simple Path of Exile 2 price checker for Linux on Wayland.</p>
 
 ## Why does this exist?
 
@@ -39,8 +18,30 @@ The goal is to provide the core price-checking functionality you're already accu
 
 No Windows support. No X11 support. Just a modern, lightweight, simplistic Wayland price checker.
 
+## Requirements
+
+- A Wayland desktop. Tested on Arch Linux with KDE Plasma, where it just works.
+- PoE 2 in borderless or fullscreen mode.
+
+Other Wayland desktops are untested. A few parts use KDE features (closing the popup on mouse-away or alt-tab, the hotkey and keyboard prompts), so elsewhere it may run with those missing.
+
+## How to use
+
+1. Download the AppImage from the [latest release](https://github.com/Drelvak/TuxCheck/releases/latest).
+2. Double-click it.
+3. Allow KDE's two prompts on first launch.
+4. In game, hover an item and press **Ctrl+D**.
+
+**About KDE's "Remote control" prompt:** that's just KDE's standard wording for apps with hotkeys. TuxCheck only uses it to press Ctrl+C to copy the hovered item. It can't see your screen or use your mouse.
+
+## Screenshots
+
+<p align="center"><img src="assets/demo.webp" alt="Hover an item, press Ctrl+D, see prices" width="800"></p>
+
+<p align="center"><img src="assets/gifts-from-above.png" alt="Gifts from Above price check" width="800"></p>
+
 ## License
 
-Free to use. Not open source: don't redistribute, rebrand or sell it without permission. See [LICENSE](LICENSE) and [third-party notices](THIRD_PARTY_NOTICES.md).
+Free to use. Please don't redistribute, rebrand or sell it without permission. See [LICENSE](LICENSE) and [third-party notices](THIRD_PARTY_NOTICES.md).
 
 Not affiliated with Grinding Gear Games.
