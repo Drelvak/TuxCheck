@@ -16,7 +16,7 @@ But if you're like me and struggle to get price checkers working reliably on Lin
 
 The goal is to provide the core price-checking functionality you're already accustomed to, while keeping everything as simple, lightweight and easy to maintain as possible.
 
-No Windows support. No X11 support. No unnecessary features. Just a price checker that works.
+No Windows support. No X11 support. Just a modern, lightweight, simplistic Wayland price checker.
 
 ## Requirements
 
