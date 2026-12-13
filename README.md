@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/logo.png" alt="TuxCheck logo" width="96"></p>
+<p align="center"><img src="assets/tuxcheck-logo.png" alt="TuxCheck logo" width="96"></p>
 <h1 align="center">TuxCheck</h1>
 <p align="center">A lightweight, simple, modern Linux-focused Path of Exile 2 price checker for Wayland.</p>
 
