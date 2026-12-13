@@ -1,9 +1,12 @@
 name: Auto release
-# Every 5 minutes, checks the "download" branch. If its VERSION has no release yet,
-# creates release v<VERSION> with the AppImage attached.
+# Runs whenever a new build is pushed to the "download" branch (plus an hourly
+# backup check). If that build's VERSION has no release yet, it creates release
+# v<VERSION> with the AppImage attached.
 on:
+  push:
+    branches: [download]
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
