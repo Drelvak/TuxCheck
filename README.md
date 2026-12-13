@@ -21,7 +21,7 @@ No Windows support. No X11 support. Just a modern, lightweight, simplistic Wayla
 ## Requirements
 
 - A Wayland desktop. Tested on Arch Linux with KDE Plasma, where it just works.
-- PoE 2 in borderless or fullscreen mode.
+- PoE 2 set to **Windowed Fullscreen** (borderless). Exclusive Fullscreen does not work.
 
 Other Wayland desktops are untested. A few parts use KDE features (closing the popup on mouse-away or alt-tab, the hotkey and keyboard prompts), so elsewhere it may run with those missing.
 
