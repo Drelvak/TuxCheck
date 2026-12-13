@@ -8,7 +8,7 @@ Made out of necessity.
 
 I've been having problems with PoE price checkers on Linux for years, especially under Wayland. With the release of PoE 2 1.0, I tried getting several existing price checkers working, and NONE of them worked reliably for me.
 
-After hours of troubleshooting, I finally got fed up. As a last-ditch effort, I vibecoded my own from scratch, and to my surprise, it actually worked. I kept using it personally, bug fixing whenever issues arose naturally in gameplay, and tweaking the interface and settings to suit my needs.
+After hours of troubleshooting, I finally got fed up. As a last-ditch effort, I vibecoded my own from scratch, and to my surprise, it actually worked. I kept using it personally, bug fixing whenever issues arose naturally in game play, and tweaking the interface and settings to suit my needs.
 
 If you don't have problems with existing price checkers, this probably isn't for you. Hell, I wasn't even going to share this with anyone. This GitHub repository was originally just a convenient way for me to manage my own files and updates.
 
