@@ -1,0 +1,51 @@
+# Changelog
+
+## v0.1.17 (2026-12-16)
+
+Cleaner popup: Rarity and Type are one-click choices under the item name, and "Priced in" is a row of text choices above the price list. Search again and Open trade are the only gold buttons.
+
+## v0.1.16 (2026-12-16)
+
+Updated item and mod data from Exiled Exchange 2 v1.0.101. Traps are now searched as weapons. The tray menu tells you when a newer version is available.
+
+## v0.1.15 (2026-12-16)
+
+Changes since v0.1.11:
+- Uniques now start with every stat unticked, so the first search is by name only (cheapest copies first).
+- New Rarity (Any/Normal/Magic/Rare) and Type (this type / whole class) dropdowns for rare and magic items. Waystones get the Rarity dropdown, and their tier is now an adjustable row.
+- Tablets search by their exact base type, like Exiled Exchange 2.
+- Fixed needless "waiting 3s" pauses that could cancel a price check.
+- The popup closes faster after the mouse leaves the item or popup.
+- Stability for long sessions: the hotkey reconnects after sleep or a KDE restart, memory no longer creeps up, and crashes are logged to ~/.cache/tuxcheck/tuxcheck.log with an automatic restart.
+
+## v0.1.11 (2026-12-14)
+
+The popup now closes quickly when you move the mouse away from the item.
+
+## v0.1.10 (2026-12-14)
+
+Clicking anywhere outside the popup now closes it right away.
+
+## v0.1.9 (2026-12-13)
+
+The version number now shows in the tray icon's right-click menu and its hover tooltip.
+
+## v0.1.8 (2026-12-13)
+
+Picking a new currency now shows feedback right away, and the re-search starts sooner.
+
+## v0.1.7 (2026-12-13)
+
+The currency switcher is now a single dropdown instead of a row of buttons.
+
+## v0.1.6 (2026-12-13)
+
+Adds a currency switcher: show prices in a different currency, for example chaos instead of chance orbs.
+
+## v0.1.5 (2026-12-13)
+
+Adds an estimated price above the listings, similar to Exiled Exchange 2.
+
+## v0.1.4 (2026-12-13)
+
+Only one copy runs at a time: launching TuxCheck again closes the old copy.

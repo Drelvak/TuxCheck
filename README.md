@@ -2,6 +2,8 @@
 <h1 align="center">TuxCheck</h1>
 <p align="center">A lightweight, simple, modern Linux-focused Path of Exile 2 price checker for Wayland.</p>
 
+**Latest version:** v0.1.17 ([changelog](CHANGELOG.md))
+
 ## Why does this exist?
 
 Made out of necessity.
@@ -33,7 +35,7 @@ Other Wayland desktops are untested. A few parts use KDE features (closing the p
 
 ## How to use
 
-1. [Download TuxCheck-x86_64.AppImage](https://github.com/Drelvak/TuxCheck/raw/download/TuxCheck-x86_64.AppImage) (always the latest version).
+1. [Download TuxCheck-x86_64.AppImage](https://github.com/Drelvak/TuxCheck/releases/latest/download/TuxCheck-x86_64.AppImage) (always the latest version).
 2. Double-click it.
 3. Allow KDE's two prompts on first launch.
 4. In game, hover an item and press **Ctrl+D**.
