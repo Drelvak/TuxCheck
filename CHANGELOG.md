@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.18 (2026-12-17)
+
+Rarity starts at the checked item's own rarity
+
 ## v0.1.17 (2026-12-16)
 
 Cleaner popup: Rarity and Type are one-click choices under the item name, and "Priced in" is a row of text choices above the price list. Search again and Open trade are the only gold buttons.
