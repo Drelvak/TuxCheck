@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.20 (2026-12-18)
+
+Remove the number pad; click a box to clear it or restore its value
+
 ## v0.1.19 (2026-12-18)
 
 Data update from Exiled Exchange 2 v1.0.104
