@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.19 (2026-12-18)
+
+Data update from Exiled Exchange 2 v1.0.104
+
 ## v0.1.18 (2026-12-17)
 
 Rarity starts at the checked item's own rarity
