@@ -2,8 +2,6 @@
 <h1 align="center">TuxCheck</h1>
 <p align="center">A lightweight, simple, modern Linux-focused Path of Exile 2 price checker for Wayland.</p>
 
-**Latest version:** v0.1.20 ([changelog](CHANGELOG.md))
-
 ## Why does this exist?
 
 Made out of necessity.
