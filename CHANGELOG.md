@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.24 (2026-12-19)
+
+Every item, currency included, uses the instant-buyout search
+
 ## v0.1.23 (2026-12-19)
 
 Wombgifts use the normal instant-buyout search with a price estimate instead of the bulk exchange
