@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.25 (2026-12-19)
+
+Unidentified uniques: pick the one it looks like from icon tiles, then price it
+
 ## v0.1.24 (2026-12-19)
 
 Every item, currency included, uses the instant-buyout search
