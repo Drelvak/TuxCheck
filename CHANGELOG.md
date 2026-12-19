@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.21 (2026-12-19)
+
+Implicit stats (e.g. ring accuracy) now match the stat whether it's implicit or explicit
+
 ## v0.1.20 (2026-12-18)
 
 Remove the number pad; click a box to clear it or restore its value
