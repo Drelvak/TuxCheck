@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.22 (2026-12-19)
+
+A stat from several sources (implicit, explicit, rune, desecrated...) is one row and is searched as one total
+
 ## v0.1.21 (2026-12-19)
 
 Implicit stats (e.g. ring accuracy) now match the stat whether it's implicit or explicit
