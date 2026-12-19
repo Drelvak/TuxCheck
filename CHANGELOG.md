@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.23 (2026-12-19)
+
+Wombgifts use the normal instant-buyout search with a price estimate instead of the bulk exchange
+
 ## v0.1.22 (2026-12-19)
 
 A stat from several sources (implicit, explicit, rune, desecrated...) is one row and is searched as one total
