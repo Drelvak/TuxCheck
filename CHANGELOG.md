@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.30 (2026-12-20)
+
+v0.1.30: list mods without a number (Sand Disks Vampiric, Grants Skill, Intimidate on Kill)
+
 ## v0.1.29 (2026-12-20)
 
 Currency with no instant-buyout listings falls back to the exchange offers
