@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.27 (2026-12-20)
+
+Fix 'Query is too complex': no weighted-sum groups; normal mods search as plain filters, implicit stats use EE2's count group
+
 ## v0.1.26 (2026-12-20)
 
 Fix 'Query is too complex': search each stat only in implicit, explicit and the item's own sources
