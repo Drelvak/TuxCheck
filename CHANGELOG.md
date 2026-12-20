@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.28 (2026-12-20)
+
+Charms/flasks: the base's own effect (e.g. +18% Chaos Resistance) is no longer treated as a mod
+
 ## v0.1.27 (2026-12-20)
 
 Fix 'Query is too complex': no weighted-sum groups; normal mods search as plain filters, implicit stats use EE2's count group
