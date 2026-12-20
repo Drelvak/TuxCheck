@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.26 (2026-12-20)
+
+Fix 'Query is too complex': search each stat only in implicit, explicit and the item's own sources
+
 ## v0.1.25 (2026-12-19)
 
 Unidentified uniques: pick the one it looks like from icon tiles, then price it
