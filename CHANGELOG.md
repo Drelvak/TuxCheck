@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.29 (2026-12-20)
+
+Currency with no instant-buyout listings falls back to the exchange offers
+
 ## v0.1.28 (2026-12-20)
 
 Charms/flasks: the base's own effect (e.g. +18% Chaos Resistance) is no longer treated as a mod
