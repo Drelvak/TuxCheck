@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.31 (2026-12-26)
+
+v0.1.31: EE2 parity: tablets' two-line mods, open prefix/suffix slot filter, waystone property filters, 8-mod waystones, option stats (Legacy of Gold etc.)
+
 ## v0.1.30 (2026-12-20)
 
 v0.1.30: list mods without a number (Sand Disks Vampiric, Grants Skill, Intimidate on Kill)
