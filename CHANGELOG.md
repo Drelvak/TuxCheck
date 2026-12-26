@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.32 (2026-12-26)
+
+v0.1.32: fresher results (1 min reuse, shows age), 'Any' ranked by live exchange rates, rows for normal bases
+
 ## v0.1.31 (2026-12-26)
 
 v0.1.31: EE2 parity: tablets' two-line mods, open prefix/suffix slot filter, waystone property filters, 8-mod waystones, option stats (Legacy of Gold etc.)
