@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.34 (2026-12-26)
+
+v0.1.34: EE2 stat matching ported (fixed numbers, multi-line, desecrated, advanced wordings); unmatched lines shown; full stat-list release check
+
 ## v0.1.33 (2026-12-26)
 
 v0.1.33: switching Rarity to Normal unticks mod rows (restored when switching back)
