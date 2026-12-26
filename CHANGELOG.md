@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.33 (2026-12-26)
+
+v0.1.33: switching Rarity to Normal unticks mod rows (restored when switching back)
+
 ## v0.1.32 (2026-12-26)
 
 v0.1.32: fresher results (1 min reuse, shows age), 'Any' ranked by live exchange rates, rows for normal bases
