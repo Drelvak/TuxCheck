@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.41 (2026-12-28)
+
+v0.1.41: items with stat rows open without a search (press Search), wait messages count down
+
 ## v0.1.40 (2026-12-28)
 
 v0.1.40: clear the clipboard before copying, like EE2, so an old item is never priced
