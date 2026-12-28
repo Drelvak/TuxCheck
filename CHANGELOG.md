@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.38 (2026-12-28)
+
+v0.1.38: keep the trade site's own cookies like EE2's session, add a 40-per-5-minutes total cap
+
 ## v0.1.37 (2026-12-28)
 
 v0.1.37: cap all trade requests at 12 a minute (GGG has an unpublished limit), 4 s between searches, count GGG's extra hits as recent like EE2
