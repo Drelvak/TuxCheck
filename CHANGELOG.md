@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.42 (2026-12-28)
+
+v0.1.42: search automatically again while more than 3 searches are left
+
 ## v0.1.41 (2026-12-28)
 
 v0.1.41: items with stat rows open without a search (press Search), wait messages count down
