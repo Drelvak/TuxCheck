@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.36 (2026-12-28)
+
+v0.1.36: waystone tier read from the base name too, like EE2, so it's always searched
+
 ## v0.1.35 (2026-12-28)
 
 v0.1.35: implicit and explicit copies of a stat are separate rows again, like EE2 (the sum couldn't be searched)
