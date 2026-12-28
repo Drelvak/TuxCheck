@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.37 (2026-12-28)
+
+v0.1.37: cap all trade requests at 12 a minute (GGG has an unpublished limit), 4 s between searches, count GGG's extra hits as recent like EE2
+
 ## v0.1.36 (2026-12-28)
 
 v0.1.36: waystone tier read from the base name too, like EE2, so it's always searched
