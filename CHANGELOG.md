@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.39 (2026-12-28)
+
+v0.1.39: total cap 20 trade requests per 5 minutes (logged-out blocks came at ~24-28)
+
 ## v0.1.38 (2026-12-28)
 
 v0.1.38: keep the trade site's own cookies like EE2's session, add a 40-per-5-minutes total cap
