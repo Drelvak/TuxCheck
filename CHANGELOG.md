@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.35 (2026-12-28)
+
+v0.1.35: implicit and explicit copies of a stat are separate rows again, like EE2 (the sum couldn't be searched)
+
 ## v0.1.34 (2026-12-26)
 
 v0.1.34: EE2 stat matching ported (fixed numbers, multi-line, desecrated, advanced wordings); unmatched lines shown; full stat-list release check
