@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.43 (2026-12-28)
+
+v0.1.43: tablets use exact uses remaining, numberless mods searched as present, 5-minute result reuse like EE2
+
 ## v0.1.42 (2026-12-28)
 
 v0.1.42: search automatically again while more than 3 searches are left
