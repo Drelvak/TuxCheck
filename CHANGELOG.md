@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.40 (2026-12-28)
+
+v0.1.40: clear the clipboard before copying, like EE2, so an old item is never priced
+
 ## v0.1.39 (2026-12-28)
 
 v0.1.39: total cap 20 trade requests per 5 minutes (logged-out blocks came at ~24-28)
