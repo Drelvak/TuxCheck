@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.45 (2026-12-31)
+
+v0.1.45: no 'too complex' with two implicit rows or on normal items; small whole numbers kept exact
+
 ## v0.1.44 (2026-12-30)
 
 Data update from Exiled Exchange 2 v1.0.105
