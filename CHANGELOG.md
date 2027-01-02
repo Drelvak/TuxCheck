@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.49 (2027-01-02)
+
+v0.1.49: rune sockets and quality above 20 as rows, like EE2 (Exceptional items)
+
 ## v0.1.48 (2027-01-02)
 
 v0.1.48: strip Superior/Exceptional like EE2, never send an unknown base type
