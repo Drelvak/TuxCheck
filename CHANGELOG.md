@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.53 (2027-01-02)
+
+v0.1.53: exchange-rate lookup never delays or fails a price check
+
 ## v0.1.52 (2027-01-02)
 
 v0.1.52: use the trade site's published limits in full, like Exiled Exchange 2
