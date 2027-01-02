@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.46 (2027-01-02)
+
+v0.1.46: when the trade site calls a search too complex, retry once with total (pseudo) rows as plain stats
+
 ## v0.1.45 (2026-12-31)
 
 v0.1.45: no 'too complex' with two implicit rows or on normal items; small whole numbers kept exact
