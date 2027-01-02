@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.52 (2027-01-02)
+
+v0.1.52: use the trade site's published limits in full, like Exiled Exchange 2
+
 ## v0.1.51 (2027-01-02)
 
 v0.1.51: wait and search by itself (up to 3 minutes, with a countdown) instead of asking to try again
