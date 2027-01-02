@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.48 (2027-01-02)
+
+v0.1.48: strip Superior/Exceptional like EE2, never send an unknown base type
+
 ## v0.1.47 (2027-01-02)
 
 v0.1.47: on 'too complex', step down to plain stats, then without computed property rows; remember the level
