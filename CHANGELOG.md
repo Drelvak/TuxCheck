@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.50 (2027-01-02)
+
+v0.1.50: remember the simpler search level for a day, so a check is accepted first time (2 requests, not 4)
+
 ## v0.1.49 (2027-01-02)
 
 v0.1.49: rune sockets and quality above 20 as rows, like EE2 (Exceptional items)
