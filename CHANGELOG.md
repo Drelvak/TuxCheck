@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.51 (2027-01-02)
+
+v0.1.51: wait and search by itself (up to 3 minutes, with a countdown) instead of asking to try again
+
 ## v0.1.50 (2027-01-02)
 
 v0.1.50: remember the simpler search level for a day, so a check is accepted first time (2 requests, not 4)
