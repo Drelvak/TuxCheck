@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.54 (2027-01-02)
+
+v0.1.54: poe.ninja prices for currency and exchange rates, like Exiled Exchange 2
+
 ## v0.1.53 (2027-01-02)
 
 v0.1.53: exchange-rate lookup never delays or fails a price check
