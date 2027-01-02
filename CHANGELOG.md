@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.47 (2027-01-02)
+
+v0.1.47: on 'too complex', step down to plain stats, then without computed property rows; remember the level
+
 ## v0.1.46 (2027-01-02)
 
 v0.1.46: when the trade site calls a search too complex, retry once with total (pseudo) rows as plain stats
